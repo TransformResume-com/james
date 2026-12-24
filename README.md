@@ -10,6 +10,14 @@
 
 A clean resume for virtual assistants and administrative professionals. Work experience sits on the left, with contact, skills, education and awards in a soft grey sidebar on the right.
 
+## Who this is for
+
+A clean resume for virtual assistants and administrative professionals.
+
+## Keywords
+
+James VA resume template, James VA resume, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
